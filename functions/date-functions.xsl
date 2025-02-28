@@ -1788,7 +1788,7 @@
     <xsl:variable name="v_month-names-and-numbers">
         <tei:listNym corresp="#cal_islamic">
             <tei:nym n="1">
-                <!-- <tei:form xml:lang="tr">Mart</tei:form> -->
+                <tei:form xml:lang="tr">Muharrem</tei:form>
                 <tei:form xml:lang="ar-Latn-x-ijmes">Muḥarram</tei:form>
                 <tei:form xml:lang="ar">محرم</tei:form>
                 <tei:form xml:lang="ar">المحرم</tei:form>
@@ -1796,7 +1796,7 @@
                 <tei:form xml:lang="ar-Latn-x-sente">Muḥ</tei:form>
             </tei:nym>
             <tei:nym n="2">
-                <!-- <tei:form xml:lang="tr">Nisan</tei:form> -->
+                <tei:form xml:lang="tr">Safer</tei:form>
                 <tei:form xml:lang="ar-Latn-x-ijmes">Ṣafar</tei:form>
                 <tei:form xml:lang="ar">صفر</tei:form>
                 <!--                    <tei:form xml:lang="ar">صفار</tei:form>-->
@@ -1809,6 +1809,7 @@
                 <tei:form xml:lang="ar">ربيع الاول</tei:form>
                 <tei:form xml:lang="ota-Latn-x-boa">Ra</tei:form>
                 <tei:form xml:lang="ar-Latn-x-sente">Rab I</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Rebîülevvel</tei:form>
             </tei:nym>
             <tei:nym n="4">
                 <!-- <tei:form xml:lang="tr">Haziran</tei:form> -->
@@ -1817,6 +1818,7 @@
                 <tei:form xml:lang="ar">ربيع الآخر</tei:form>
                 <tei:form xml:lang="ota-Latn-x-boa">R</tei:form>
                 <tei:form xml:lang="ar-Latn-x-sente">Rab II</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Rebîülâhir</tei:form>
             </tei:nym>
             <tei:nym n="5">
                 <!-- <tei:form xml:lang="tr">Temmuz</tei:form> -->
@@ -1825,6 +1827,7 @@
                 <tei:form xml:lang="ar">جمادي الاولى</tei:form>
                 <tei:form xml:lang="ota-Latn-x-boa">Ca</tei:form>
                 <tei:form xml:lang="ar-Latn-x-sente">Jum I</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Cemâziyelevvel</tei:form>
             </tei:nym>
             <tei:nym n="6">
                 <!-- <tei:form xml:lang="tr">Ağustos</tei:form> -->
@@ -1833,30 +1836,31 @@
                 <tei:form xml:lang="ar">جمادى الآخرة</tei:form>
                 <tei:form xml:lang="ota-Latn-x-boa">C</tei:form>
                 <tei:form xml:lang="ar-Latn-x-sente">Jum II</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Cemâziyelâhir</tei:form>
             </tei:nym>
             <tei:nym n="7">
-                <!-- <tei:form xml:lang="tr">Eylül</tei:form> -->
+                <tei:form xml:lang="tr">Receb</tei:form>
                 <tei:form xml:lang="ar-Latn-x-ijmes">Rajab</tei:form>
                 <tei:form xml:lang="ar">رجب</tei:form>
                 <tei:form xml:lang="ota-Latn-x-boa">B</tei:form>
                 <tei:form xml:lang="ar-Latn-x-sente">Raj</tei:form>
             </tei:nym>
             <tei:nym n="8">
-                <!-- <tei:form xml:lang="tr">Ekim</tei:form> -->
+                <tei:form xml:lang="tr">Şaban</tei:form>
                 <tei:form xml:lang="ar-Latn-x-ijmes">Shaʿbān</tei:form>
                 <tei:form xml:lang="ar">شعبان</tei:form>
                 <tei:form xml:lang="ota-Latn-x-boa">Ş</tei:form>
                 <tei:form xml:lang="ar-Latn-x-sente">Shaʿ</tei:form>
             </tei:nym>
             <tei:nym n="9">
-                <!-- <tei:form xml:lang="tr">Kasım</tei:form> -->
+                <tei:form xml:lang="tr">Ramazan</tei:form>
                 <tei:form xml:lang="ar-Latn-x-ijmes">Ramaḍān</tei:form>
                 <tei:form xml:lang="ar">رمضان</tei:form>
                 <tei:form xml:lang="ota-Latn-x-boa">N</tei:form>
                 <tei:form xml:lang="ar-Latn-x-sente">Ram</tei:form>
             </tei:nym>
             <tei:nym n="10">
-                <!-- <tei:form xml:lang="tr">Aralık</tei:form> -->
+                <tei:form xml:lang="tr">Şevval</tei:form>
                 <tei:form xml:lang="ar-Latn-x-ijmes">Shawwāl</tei:form>
                 <tei:form xml:lang="ar">شوال</tei:form>
                 <tei:form xml:lang="ota-Latn-x-boa">L</tei:form>
@@ -1869,6 +1873,7 @@
                 <tei:form xml:lang="ar">ذي القعدة</tei:form>
                 <tei:form xml:lang="ota-Latn-x-boa">Za</tei:form>
                 <tei:form xml:lang="ar-Latn-x-sente">Dhu I</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Zilkade</tei:form>
             </tei:nym>
             <tei:nym n="12">
                 <!-- <tei:form xml:lang="tr">Şubat</tei:form> -->
@@ -1877,6 +1882,7 @@
                 <tei:form xml:lang="ar">ذي الحجة</tei:form>
                 <tei:form xml:lang="ota-Latn-x-boa">Z</tei:form>
                 <tei:form xml:lang="ar-Latn-x-sente">Dhu II</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Zilhicce</tei:form>
             </tei:nym>
         </tei:listNym>
         <tei:listNym corresp="#cal_ottomanfiscal">
@@ -1930,6 +1936,7 @@
                 <tei:form xml:lang="ar-Latn-x-sente">Ayl</tei:form>
                 <tei:form xml:lang="ar">ايلول</tei:form>
                 <tei:form xml:lang="ota-Latn-x-boa">Ey</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Eylul</tei:form>
             </tei:nym>
             <tei:nym n="8">
                 <tei:form xml:lang="tr">Ekim</tei:form>
@@ -1939,6 +1946,8 @@
                 <tei:form xml:lang="ar">تشرين ١</tei:form>
                 <tei:form xml:lang="ar">ت ١</tei:form>
                 <tei:form xml:lang="ota-Latn-x-boa">Tş</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Teşrînievvel</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Teşrin-i evvel</tei:form>
             </tei:nym>
             <tei:nym n="9">
                 <tei:form xml:lang="tr">Kasım</tei:form>
@@ -1948,6 +1957,8 @@
                 <tei:form xml:lang="ar">تشرين ٢</tei:form>
                 <tei:form xml:lang="ar">ت ٢</tei:form>
                 <tei:form xml:lang="ota-Latn-x-boa">Tn</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Teşrînisâni</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Teşrin-i sani</tei:form>
             </tei:nym>
             <tei:nym n="10">
                 <tei:form xml:lang="tr">Aralık</tei:form>
@@ -1958,6 +1969,8 @@
                 <tei:form xml:lang="ar">كانون ١</tei:form>
                 <tei:form xml:lang="ar">ك ١</tei:form>
                 <tei:form xml:lang="ota-Latn-x-boa">Ke</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Kânunuevvel</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Kanun-u evvel</tei:form>
             </tei:nym>
             <tei:nym n="11">
                 <tei:form xml:lang="tr">Ocak</tei:form>
@@ -1968,6 +1981,8 @@
                 <tei:form xml:lang="ar">كانون ٢</tei:form>
                 <tei:form xml:lang="ar">ك ٢</tei:form>
                 <tei:form xml:lang="ota-Latn-x-boa">Ks</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Kânunusâni</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Kanun-ı sani</tei:form>
             </tei:nym>
             <tei:nym n="12">
                 <tei:form xml:lang="tr">Şubat</tei:form>
