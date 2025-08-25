@@ -1810,6 +1810,8 @@
                 <tei:form xml:lang="ota-Latn-x-boa">Ra</tei:form>
                 <tei:form xml:lang="ar-Latn-x-sente">Rab I</tei:form>
                 <tei:form xml:lang="ota-Latn-TR">Rebîülevvel</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Rebiülevel</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Rebiülevvel</tei:form>
             </tei:nym>
             <tei:nym n="4">
                 <!-- <tei:form xml:lang="tr">Haziran</tei:form> -->
@@ -1819,6 +1821,9 @@
                 <tei:form xml:lang="ota-Latn-x-boa">R</tei:form>
                 <tei:form xml:lang="ar-Latn-x-sente">Rab II</tei:form>
                 <tei:form xml:lang="ota-Latn-TR">Rebîülâhir</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Rebiülahir</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Rebiülahır</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Rebiülâhir</tei:form>
             </tei:nym>
             <tei:nym n="5">
                 <!-- <tei:form xml:lang="tr">Temmuz</tei:form> -->
@@ -1828,6 +1833,9 @@
                 <tei:form xml:lang="ota-Latn-x-boa">Ca</tei:form>
                 <tei:form xml:lang="ar-Latn-x-sente">Jum I</tei:form>
                 <tei:form xml:lang="ota-Latn-TR">Cemâziyelevvel</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Cemazilevvel</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Cemaziyelevvel</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Cemaziülevvel</tei:form>
             </tei:nym>
             <tei:nym n="6">
                 <!-- <tei:form xml:lang="tr">Ağustos</tei:form> -->
@@ -1948,6 +1956,12 @@
                 <tei:form xml:lang="ota-Latn-x-boa">Tş</tei:form>
                 <tei:form xml:lang="ota-Latn-TR">Teşrînievvel</tei:form>
                 <tei:form xml:lang="ota-Latn-TR">Teşrin-i evvel</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Tesrinievel</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Tesrinievvel</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Teşrinevvel</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Teşrinievvel</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Tesrin-i evvel</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Tesrin-I evvel</tei:form>
             </tei:nym>
             <tei:nym n="9">
                 <tei:form xml:lang="tr">Kasım</tei:form>
@@ -1959,6 +1973,8 @@
                 <tei:form xml:lang="ota-Latn-x-boa">Tn</tei:form>
                 <tei:form xml:lang="ota-Latn-TR">Teşrînisâni</tei:form>
                 <tei:form xml:lang="ota-Latn-TR">Teşrin-i sani</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Teşrinisani</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Teşrinisâni</tei:form>
             </tei:nym>
             <tei:nym n="10">
                 <tei:form xml:lang="tr">Aralık</tei:form>
@@ -1971,6 +1987,13 @@
                 <tei:form xml:lang="ota-Latn-x-boa">Ke</tei:form>
                 <tei:form xml:lang="ota-Latn-TR">Kânunuevvel</tei:form>
                 <tei:form xml:lang="ota-Latn-TR">Kanun-u evvel</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Kaninievvel</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Kanunevvel</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Kanunievvel</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Kanunuevvel</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Kanuunuevvel</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Kanun-i evvel</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Kanun-ı evvel</tei:form>
             </tei:nym>
             <tei:nym n="11">
                 <tei:form xml:lang="tr">Ocak</tei:form>
@@ -1983,6 +2006,12 @@
                 <tei:form xml:lang="ota-Latn-x-boa">Ks</tei:form>
                 <tei:form xml:lang="ota-Latn-TR">Kânunusâni</tei:form>
                 <tei:form xml:lang="ota-Latn-TR">Kanun-ı sani</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Kanun-i sani</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Kanunisani</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Kanunuisani</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Kanunusani</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Kânunisani</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Kânunusani</tei:form>
             </tei:nym>
             <tei:nym n="12">
                 <tei:form xml:lang="tr">Şubat</tei:form>
@@ -2004,6 +2033,14 @@
                 <tei:form xml:lang="ar-EG">يناير</tei:form>
                 <tei:form xml:lang="en">January</tei:form>
                 <tei:form xml:lang="en">Jan</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Kânunusâni</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Kanun-ı sani</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Kanun-i sani</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Kanunisani</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Kanunuisani</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Kanunusani</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Kânunisani</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Kânunusani</tei:form>
             </tei:nym>
             <tei:nym n="2">
                 <tei:form xml:lang="tr">Şubat</tei:form>
@@ -2092,6 +2129,14 @@
                 <tei:form xml:lang="ar-EG">اكتوبر</tei:form>
                 <tei:form xml:lang="en">October</tei:form>
                 <tei:form xml:lang="en">Oct</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Teşrînievvel</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Teşrin-i evvel</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Tesrinievel</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Tesrinievvel</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Teşrinevvel</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Teşrinievvel</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Tesrin-i evvel</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Tesrin-I evvel</tei:form>
             </tei:nym>
             <tei:nym n="11">
                 <tei:form xml:lang="tr">Kasım</tei:form>
@@ -2104,6 +2149,10 @@
                 <tei:form xml:lang="ar-EG">نوڤمبر</tei:form>
                 <tei:form xml:lang="en">November</tei:form>
                 <tei:form xml:lang="en">Nov</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Teşrînisâni</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Teşrin-i sani</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Teşrinisani</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Teşrinisâni</tei:form>
             </tei:nym>
             <tei:nym n="12">
                 <tei:form xml:lang="tr">Aralık</tei:form>
@@ -2117,6 +2166,15 @@
                 <tei:form xml:lang="ar-EG">ديسمبر</tei:form>
                 <tei:form xml:lang="en">December</tei:form>
                 <tei:form xml:lang="en">Dec</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Kânunuevvel</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Kanun-u evvel</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Kaninievvel</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Kanunevvel</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Kanunievvel</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Kanunuevvel</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Kanuunuevvel</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Kanun-i evvel</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Kanun-ı evvel</tei:form>
             </tei:nym>
         </tei:listNym>
         <tei:listNym corresp="#cal_coptic">
