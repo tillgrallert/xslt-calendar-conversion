@@ -7,18 +7,20 @@
     version="3.0">
     <xsl:output method="html" indent="yes"/>
 <!--    <xsl:include href="https://tillgrallert.github.io/xslt-calendar-conversion/functions/date-functions.xsl"/>-->
-    <xsl:include href="functions/date-functions.xsl"/>
+    <xsl:import href="functions/date-functions.xsl"/>
     <xsl:template match="/">
-        <xsl:variable name="v_input" select="'10 August 1907'"/>
-        <xsl:variable name="v_gregorian-date" select="oape:date-normalise-input($v_input,'en', '#cal_gregorian')"/>
-<!--        <xsl:variable name="v_gregorian-date" select="oape:date-convert-julian-day-to-gregorian(oape:date-convert-coptic-to-julian-day('1609-10-07'))"/>-->
+        <xsl:variable name="v_input" select="'21 Rab II 1341'"/>
+        <!-- establish calendar -->
+        <xsl:variable name="v_calendar" select="oape:date-establish-calendar($v_input, 'date', false())"/>
+        <xsl:variable name="v_date-normalised" select="oape:date-normalise-input($v_input,'en', $v_calendar)"/>
+        <xsl:variable name="v_gregorian-date" select="oape:date-convert-calendars($v_date-normalised, $v_calendar, '#cal_gregorian')"/>
         <xsl:variable name="v_islamic-date" select="oape:date-convert-calendars($v_gregorian-date, '#cal_gregorian', 'https://www.wikidata.org/wiki/Q28892')"/>
         <xsl:variable name="v_julian-date" select="oape:date-convert-calendars($v_gregorian-date, '#cal_gregorian', 'https://www.wikidata.org/wiki/Q1279922')"/>
         <xsl:variable name="v_ottoman-fiscal-date" select="oape:date-convert-calendars($v_gregorian-date, '#cal_gregorian', '#cal_ottomanfiscal')"/>
         <xsl:variable name="v_coptic-date" select="oape:date-convert-calendars($v_gregorian-date,'#cal_gregorian', '#cal_coptic')"/>
         <!-- output -->
         <div>
-        <h1>Input: <xsl:value-of select="$v_gregorian-date"/></h1>
+        <h1>Input: <xsl:value-of select="$v_input"/> = <xsl:value-of select="$v_date-normalised"/>, <xsl:value-of select="$v_calendar"/></h1>
         <ul>
             <li>Gregorian date: <xsl:copy-of select="oape:date-format-iso-string-to-tei($v_gregorian-date, '#cal_gregorian', true(), true(),'ar')"/>
             </li>
