@@ -1824,6 +1824,7 @@
                 <tei:form xml:lang="ota-Latn-TR">Rebiülahir</tei:form>
                 <tei:form xml:lang="ota-Latn-TR">Rebiülahır</tei:form>
                 <tei:form xml:lang="ota-Latn-TR">Rebiülâhir</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Rabiul-ahir</tei:form>
             </tei:nym>
             <tei:nym n="5">
                 <!-- <tei:form xml:lang="tr">Temmuz</tei:form> -->
