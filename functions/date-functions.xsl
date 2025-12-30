@@ -71,8 +71,10 @@
     <xsl:param name="p_julian-day-for-islamic-base" select="1948439.5"/>
     <!-- Julian day for Coptic 0001-01-01 -->
     <xsl:param name="p_julian-day-for-coptic-base" select="1825029"/>
-    <!-- treshhold year for deciding whether a date belongs to the Ottomann fiscal or the Julian calendar -->
-    <xsl:param name="p_ottoman-fiscal-last-year" select="1338"/>
+    <!-- treshhold year for deciding whether a date belongs to the Ottomann fiscal or the Julian calendar, note that some Turkish sources extend the use beyond 1338 -->
+    <xsl:param name="p_ottoman-fiscal-last-year" select="1360"/>
+    <!-- some sources seem not  to abide by the 1917 / 1333 calendar reform -->
+    <xsl:param name="p_month-synchronisation-gregorian-ottoman-fiscal-in-1917" select="true()"/>
     <xsl:param as="xs:double" name="p_islamic-last-year"
         select="number(substring(oape:date-convert-calendars(string(format-date(current-date(), '[Y0001]-[M01]-[D01]')), '#cal_gregorian', '#cal_islamic'), 1, 4))"/>
     <xsl:param name="p_debug" select="false()"/>
@@ -544,10 +546,14 @@
             </xsl:choose>
         </xsl:variable>
         <!-- this variable computes the Hijrī date for the 1 Mar of $v_julian-year. As the lunar year is 354.37 solar days long, it is 11 to 12 days short than the solar year. If 1 Muḥ falls between 1 Mar J and 12 Mar J, the years should be synchronised. But computation is more complicated than empirically established differences between the calendars -->
-        <!-- in 1917 Mālī was synchronised to the Gregorian calendar in two steps: 1333-01-01 M was established as 1917-03-01 and 1334-01-01 was synchronised to 1918-01-01. Yet, despite the alignement of numerical values, the month names, of course, remained untouched: 1334-01-01 was 1 Kan I 1334 and not 1 Mārt 1334 -->
+        <!-- in 1917 Mālī was synchronised to the Gregorian calendar in two steps: 1333-01-01 M was established as 1917-03-01 and 1334-01-01 was synchronised to 1918-01-01. Yet, despite the alignment of numerical values, the month names, of course, remained untouched: 1334-01-01 was 1 Kan I 1334 and not 1 Mārt 1334 -->
         <!-- the current iteration is not correct for the first 13 days of 1333 / last 13 days of 1332 -->
         <xsl:choose>
             <xsl:when test="$v_ottoman-fiscal-year &lt; 1333">
+                <xsl:value-of select="concat(format-number($v_ottoman-fiscal-year, '0000'), '-', format-number($v_ottoman-fiscal-month, '00'), '-', format-number($v_julian-day, '00'))"/>
+            </xsl:when>
+            <!-- some sources use the old Ottoman fiscal calender after 1333 -->
+            <xsl:when test="($v_ottoman-fiscal-year &gt;= 1333) and ($p_month-synchronisation-gregorian-ottoman-fiscal-in-1917 = false())">
                 <xsl:value-of select="concat(format-number($v_ottoman-fiscal-year, '0000'), '-', format-number($v_ottoman-fiscal-month, '00'), '-', format-number($v_julian-day, '00'))"/>
             </xsl:when>
             <xsl:otherwise>
@@ -633,6 +639,10 @@
         <!-- the current iteration is not correct for the first 13 days of 1333 / last 13 days of 1332 -->
         <xsl:choose>
             <xsl:when test="$v_ottoman-fiscal-year &lt; 1333">
+                <xsl:value-of select="concat(format-number($v_julian-year, '0000'), '-', format-number($v_julian-month, '00'), '-', format-number($v_ottoman-fiscal-day, '00'))"/>
+            </xsl:when>
+            <!-- some sources use the old Ottoman fiscal calender after 1333 -->
+            <xsl:when test="($v_ottoman-fiscal-year &gt;= 1333) and ($p_month-synchronisation-gregorian-ottoman-fiscal-in-1917 = false())">
                 <xsl:value-of select="concat(format-number($v_julian-year, '0000'), '-', format-number($v_julian-month, '00'), '-', format-number($v_ottoman-fiscal-day, '00'))"/>
             </xsl:when>
             <xsl:otherwise>
