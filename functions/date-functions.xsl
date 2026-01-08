@@ -1835,6 +1835,7 @@
                 <tei:form xml:lang="ota-Latn-TR">Rebiülahır</tei:form>
                 <tei:form xml:lang="ota-Latn-TR">Rebiülâhir</tei:form>
                 <tei:form xml:lang="ota-Latn-TR">Rabiul-ahir</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Rabiülahır</tei:form>
             </tei:nym>
             <tei:nym n="5">
                 <!-- <tei:form xml:lang="tr">Temmuz</tei:form> -->
@@ -1847,6 +1848,7 @@
                 <tei:form xml:lang="ota-Latn-TR">Cemazilevvel</tei:form>
                 <tei:form xml:lang="ota-Latn-TR">Cemaziyelevvel</tei:form>
                 <tei:form xml:lang="ota-Latn-TR">Cemaziülevvel</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Cumadelahire</tei:form>
             </tei:nym>
             <tei:nym n="6">
                 <!-- <tei:form xml:lang="tr">Ağustos</tei:form> -->
@@ -1856,6 +1858,11 @@
                 <tei:form xml:lang="ota-Latn-x-boa">C</tei:form>
                 <tei:form xml:lang="ar-Latn-x-sente">Jum II</tei:form>
                 <tei:form xml:lang="ota-Latn-TR">Cemâziyelâhir</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Cemazilahir</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Cemazilahire</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Cemazilahır</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Cemaziyelâhir</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Cemaziülahır</tei:form>
             </tei:nym>
             <tei:nym n="7">
                 <tei:form xml:lang="tr">Receb</tei:form>
@@ -1863,6 +1870,7 @@
                 <tei:form xml:lang="ar">رجب</tei:form>
                 <tei:form xml:lang="ota-Latn-x-boa">B</tei:form>
                 <tei:form xml:lang="ar-Latn-x-sente">Raj</tei:form>
+                <tei:form xml:lang="tr">Recep</tei:form>
             </tei:nym>
             <tei:nym n="8">
                 <tei:form xml:lang="tr">Şaban</tei:form>
@@ -1880,6 +1888,7 @@
             </tei:nym>
             <tei:nym n="10">
                 <tei:form xml:lang="tr">Şevval</tei:form>
+                <tei:form xml:lang="tr">Şavval</tei:form>
                 <tei:form xml:lang="ar-Latn-x-ijmes">Shawwāl</tei:form>
                 <tei:form xml:lang="ar">شوال</tei:form>
                 <tei:form xml:lang="ota-Latn-x-boa">L</tei:form>
@@ -1893,6 +1902,7 @@
                 <tei:form xml:lang="ota-Latn-x-boa">Za</tei:form>
                 <tei:form xml:lang="ar-Latn-x-sente">Dhu I</tei:form>
                 <tei:form xml:lang="ota-Latn-TR">Zilkade</tei:form>
+                <tei:form xml:lang="tr">Zilkaade</tei:form>
             </tei:nym>
             <tei:nym n="12">
                 <!-- <tei:form xml:lang="tr">Şubat</tei:form> -->
@@ -1927,6 +1937,7 @@
                 <tei:form xml:lang="ar">مايس</tei:form>
                 <tei:form xml:lang="ota-Latn-x-boa">Ma</tei:form>
                 <tei:form xml:lang="ar-Latn-x-sente">Māy</tei:form>
+                <tei:form xml:lang="tr" type="alt">Mayis</tei:form>
             </tei:nym>
             <tei:nym n="4">
                 <tei:form xml:lang="tr">Haziran</tei:form>
@@ -1986,6 +1997,8 @@
                 <tei:form xml:lang="ota-Latn-TR">Teşrin-i sani</tei:form>
                 <tei:form xml:lang="ota-Latn-TR">Teşrinisani</tei:form>
                 <tei:form xml:lang="ota-Latn-TR">Teşrinisâni</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Teşrinisanî</tei:form>
+                <tei:form xml:lang="ota-Latn-TR">Teşrinisânni</tei:form>
             </tei:nym>
             <tei:nym n="10">
                 <tei:form xml:lang="tr">Aralık</tei:form>
@@ -2029,6 +2042,7 @@
                 <tei:form xml:lang="ar-Latn-x-ijmes">Shubāṭ</tei:form>
                 <tei:form xml:lang="ar-Latn-x-sente">Shub</tei:form>
                 <tei:form xml:lang="ar">شباط</tei:form>
+                <tei:form xml:lang="tr" type="alt">Subat</tei:form>
             </tei:nym>
         </tei:listNym>
         <!-- these are also the month names of the Gregorian calendar -->
@@ -2044,6 +2058,7 @@
                 <tei:form xml:lang="ar-EG">يناير</tei:form>
                 <tei:form xml:lang="en">January</tei:form>
                 <tei:form xml:lang="en">Jan</tei:form>
+                <tei:form xml:lang="fr">Janvier</tei:form>
                 <tei:form xml:lang="ota-Latn-TR">Kânunusâni</tei:form>
                 <tei:form xml:lang="ota-Latn-TR">Kanun-ı sani</tei:form>
                 <tei:form xml:lang="ota-Latn-TR">Kanun-i sani</tei:form>
@@ -2061,6 +2076,8 @@
                 <tei:form xml:lang="ar-EG">فبراير</tei:form>
                 <tei:form xml:lang="en">February</tei:form>
                 <tei:form xml:lang="en">Feb</tei:form>
+                <tei:form xml:lang="fr">Fevrier</tei:form>
+                <tei:form xml:lang="tr" type="alt">Subat</tei:form>
             </tei:nym>
             <tei:nym n="3">
                 <tei:form xml:lang="tr">Mart</tei:form>
@@ -2082,6 +2099,7 @@
                 <tei:form xml:lang="ar-EG">ابريل</tei:form>
                 <tei:form xml:lang="en">April</tei:form>
                 <tei:form xml:lang="en">Apr</tei:form>
+                <tei:form xml:lang="fr">Avril</tei:form>
             </tei:nym>
             <tei:nym n="5">
                 <tei:form xml:lang="tr">Mayıs</tei:form>
@@ -2091,6 +2109,7 @@
                 <tei:form xml:lang="ar">ايار</tei:form>
                 <tei:form xml:lang="ar-EG">مايو</tei:form>
                 <tei:form xml:lang="en">May</tei:form>
+                <tei:form xml:lang="tr" type="alt">Mayis</tei:form>
             </tei:nym>
             <tei:nym n="6">
                 <tei:form xml:lang="tr">Haziran</tei:form>
@@ -2102,6 +2121,8 @@
                 <tei:form xml:lang="ar-EG">يونيه</tei:form>
                 <tei:form xml:lang="en">June</tei:form>
                 <tei:form xml:lang="en">Jun</tei:form>
+                <tei:form xml:lang="fr">Juin</tei:form>
+                <tei:form xml:lang="tr">Yunyo</tei:form>
             </tei:nym>
             <tei:nym n="7">
                 <tei:form xml:lang="tr">Temmuz</tei:form>
@@ -2111,6 +2132,7 @@
                 <tei:form xml:lang="ar-EG">يوليو</tei:form>
                 <tei:form xml:lang="en">July</tei:form>
                 <tei:form xml:lang="en">Jul</tei:form>
+                <tei:form xml:lang="fr">Juillet</tei:form>
             </tei:nym>
             <tei:nym n="8">
                 <tei:form xml:lang="tr">Ağustos</tei:form>
@@ -2120,6 +2142,8 @@
                 <tei:form xml:lang="ar-EG">اغسطس</tei:form>
                 <tei:form xml:lang="en">August</tei:form>
                 <tei:form xml:lang="en">Aug</tei:form>
+                <tei:form xml:lang="fr">Aout</tei:form>
+                <tei:form xml:lang="tr" type="alt">Agustos</tei:form>
             </tei:nym>
             <tei:nym n="9">
                 <tei:form xml:lang="tr">Eylül</tei:form>
@@ -2176,6 +2200,7 @@
                 <tei:form xml:lang="ar-EG">دسمبر</tei:form>
                 <tei:form xml:lang="ar-EG">ديسمبر</tei:form>
                 <tei:form xml:lang="en">December</tei:form>
+                <tei:form xml:lang="fr">Decembre</tei:form>
                 <tei:form xml:lang="en">Dec</tei:form>
                 <tei:form xml:lang="ota-Latn-TR">Kânunuevvel</tei:form>
                 <tei:form xml:lang="ota-Latn-TR">Kanun-u evvel</tei:form>
